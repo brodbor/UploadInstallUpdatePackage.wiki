@@ -1,4 +1,6 @@
 # Simple Sitecore Package Installer
+# Intro
+This feature was designed to help with installation of .UPDATE packages overt HTTP protocols and by using Sitecore standard WebAPI.
 
 ## Installation
 1. Add JWT token to ConnectionStrings.config file:   
